@@ -1,0 +1,6 @@
+{
+  "name": "Dragon9 Federation & Fluid Motion TV",
+  "description": "Unified 3-node digital media and sovereign engineering portal for Dragon9.online, Fluid Motion TV.site, and Fluidmotiontv.tech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
